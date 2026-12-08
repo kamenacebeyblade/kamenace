@@ -1,4 +1,4 @@
-// 仮面Aアプリの通知（Amazonで定価以下・在庫あり）を受けて表示する。
+// 仮面Aアプリの通知（Amazon直販の在庫あり）を受けて表示する。
 // 送り手は Cloudflare Worker kamenace-amazon-watch。通知を押すとアプリのその商品のパーツ検索が開く。
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
